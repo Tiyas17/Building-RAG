@@ -1,0 +1,15 @@
+COMPANY PROFILE: ALPHABET INC. (GOOGLE)
+
+OVERVIEW
+Alphabet Inc. is a collection of businesses, the largest of which is Google. Google is an AI-first company focused on organizing the world's information and making it universally accessible and useful. The company operates through two core segments: Google Services and Google Cloud, while non-Google businesses are reported collectively as Other Bets. Over the last five years, Google has invested more than $200 billion in research and development.
+
+CORE SEGMENTS & PRODUCTS
+1. Google Services: This segment drives the majority of the company's revenue. Key products include Google Search, which processes trillions of queries annually; YouTube, which supports the global creator economy via the YouTube Partner Program; and Android, Google Maps, and Google Play.
+2. Google Cloud: This enterprise segment helps customers build for the future, improve corporate productivity, reduce operational costs, and unlock new growth engines using advanced infrastructure.
+3. Other Bets: Includes early-stage companies operating in high-growth technology and health sectors, such as Waymo (autonomous vehicles) and Verily (life sciences).
+
+ARTIFICIAL INTELLIGENCE STRATEGY
+Since 2016, Google has transitioned into an AI-first company. Centralized AI research and development teams focus on advanced machine learning architectures and developing frontier models, including the Gemini ecosystem (such as the recent Gemini 2.0 release). This core technology is deeply integrated across consumer search interfaces and enterprise-grade Cloud services to usher in the agentic era of computing.
+
+FORWARD-LOOKING INFRASTRUCTURE
+Google expects capital expenditures to increase continually, driven by massive technical infrastructure investments. These investments primarily support computational scaling required for AI engineering, global data center expansion, and custom tensor processing units (TPUs).

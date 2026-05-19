@@ -1,0 +1,15 @@
+COMPANY PROFILE: MICROSOFT CORPORATION
+
+OVERVIEW
+Founded in 1975, Microsoft Corporation is a global technology company whose core mission is to empower every person and every organization on the planet to achieve more. Microsoft develops, licenses, and supports a comprehensive ecosystem of software, services, devices, and enterprise solutions. The company operates in a new tech stack heavily defined by the intelligent cloud and intelligent edge.
+
+CORE SEGMENTS & PRODUCTS
+1. Productivity and Business Processes: This segment brings together commercial and consumer products designed to reinvent modern workplaces. It includes the Microsoft 365 suite (Word, Excel, PowerPoint), Microsoft Teams (the digital hub for collaboration), Microsoft Dynamics (business applications), and LinkedIn.
+2. Intelligent Cloud: Consists of public, private, and hybrid server products and cloud services. The flagship platform, Microsoft Azure, provides comprehensive AI-driven compute, storage, and developer tool frameworks.
+3. More Personal Computing: Focuses on user-centric tech, including the Windows operating system, Xbox gaming hardware and content services, and Surface computing devices.
+
+ARTIFICIAL INTELLIGENCE STRATEGY
+Microsoft focuses its R&D on three interconnected ambitions: reinventing productivity, building the intelligent cloud, and creating personal computing. Security is prioritized above all else. Microsoft has integrated advanced, multi-modal AI capabilities deeply into its tech stack through copilots and strategic partnerships, empowering enterprise organizations to digitize critical workflows and maximize operational agility.
+
+FORWARD-LOOKING INFRASTRUCTURE
+Microsoft's long-term growth depends heavily on securely delivering continuous infrastructure innovation. The company manages a massive global footprint of datacenters. Strategy dictates intensive ongoing capital expenditure to scale this global infrastructure, expanding computational capacity to meet the soaring worldwide demand for digital transformations and AI workloads.

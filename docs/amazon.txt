@@ -1,0 +1,15 @@
+COMPANY PROFILE: AMAZON.COM, INC.
+
+OVERVIEW
+Amazon.com, Inc. is a global technology company guided by four core principles: customer obsession rather than competitor focus, passion for invention, commitment to operational excellence, and long-term thinking. Founded originally as an online bookstore, Amazon has scaled into a diversified conglomerate spanning e-commerce, cloud computing, digital streaming, and artificial intelligence.
+
+CORE SEGMENTS & PRODUCTS
+1. North America & International E-Commerce: Amazon operates highly scaled digital marketplaces optimized by an intricate logistics framework. Services include Fulfillment by Amazon (FBA) and the Amazon Prime subscription program, which offers fast shipping, exclusive streaming content, and members-only deals.
+2. Amazon Web Services (AWS): AWS is the world’s most comprehensive and broadly adopted cloud platform, offering over 200 fully featured services from data centers globally. It serves millions of customers—including fast-growing startups, largest enterprises, and leading government agencies.
+3. Digital Entertainment & Devices: Covers prime video, Amazon Music, and consumer hardware lines including Kindle e-readers, Fire TV, and Echo smart devices integrated with Alexa.
+
+ARTIFICIAL INTELLIGENCE STRATEGY
+Amazon builds artificial intelligence and machine learning into the foundation of its entire business model. For e-commerce, AI powers personalized recommendation engines, inventory forecasting, and supply chain automation. On the cloud computing side, AWS provides robust enterprise-facing generative AI tools, such as Amazon Bedrock, allowing clients to build secure corporate AI agents using foundational models.
+
+FORWARD-LOOKING INFRASTRUCTURE
+To keep pace with growing cloud compute demands and retail logistics, Amazon heavily invests capital into fulfillment center automation, robotics, and next-generation AWS data infrastructure. The company focuses significantly on developing custom silicon chips, such as Trainium and Inferentia, to optimize machine learning workloads cost-effectively.
