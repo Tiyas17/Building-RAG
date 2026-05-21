@@ -11,15 +11,15 @@ db=Chroma(persist_directory=persistent_dir, embedding_function=embedding_model, 
 
 query="Summarize the primary drivers behind the increasing capital expenditures and global data center expansions for these companies"
 
-retriever=db.as_retriever(search_type="mmr",search_kwargs={"k": 5})
+#retriever=db.as_retriever(search_type="mmr",search_kwargs={"k": 5})
 
-# retriever=db.as_retriever(
-#     search_type="similarity_score_threshold",
-#     search_kwargs={
-#         "k": 3,
-#         "score_threshold": 0.3
-#     }
-# )
+retriever=db.as_retriever(
+        search_type="similarity_score_threshold",
+        search_kwargs={
+        "k": 3,
+        "score_threshold": 0.3
+     }
+)
 
 relevant_docs=retriever.invoke(query)
 print(f"User query: {query}")
